@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+pydub
+soundfile
+ffmpeg-python
+demucs
+deepfilternet
+numpy
+scipy
+pyloudnorm
